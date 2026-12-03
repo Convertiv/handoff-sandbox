@@ -1,0 +1,42 @@
+.closing-cta {
+  padding: 40px 56px 96px;
+  background: var(--ground);
+}
+
+/* Blue panel with a few soft light sweeps layered on top to suggest the swirl. */
+.closing-cta__panel {
+  position: relative;
+  overflow: hidden;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 96px 32px;
+  text-align: center;
+  color: #ffffff;
+  border-radius: 24px;
+  background-color: var(--accent);
+  background-image:
+    radial-gradient(60% 120% at 12% 100%, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 60%),
+    radial-gradient(45% 90% at 42% 0%, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 60%),
+    radial-gradient(50% 100% at 30% 60%, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0) 60%),
+    linear-gradient(115deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 45%);
+}
+
+.closing-cta__heading {
+  font-size: 56px;
+  line-height: 1.1;
+  color: #ffffff;
+  margin: 0 0 16px;
+}
+
+.closing-cta__subheading {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 640px;
+  margin: 0 auto 32px;
+}
+
+.closing-cta__button {
+  font-size: 16px;
+  padding: 14px 24px;
+}

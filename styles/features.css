@@ -1,0 +1,127 @@
+.features {
+  padding: 96px 56px;
+  background: var(--ground);
+  border-top: 1px solid var(--border-alt);
+}
+
+.features__inner {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+.features__eyebrow {
+  margin-bottom: 20px;
+}
+
+.features__heading {
+  font-size: 44px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.features__intro {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 0 48px;
+}
+
+.features__grid {
+  display: grid;
+  gap: 16px;
+}
+
+.features__grid--2 { grid-template-columns: repeat(2, 1fr); }
+.features__grid--3 { grid-template-columns: repeat(3, 1fr); }
+.features__grid--4 { grid-template-columns: repeat(4, 1fr); }
+
+/* Staggered entrance: each card waits `--i` steps before fading up.
+   Cards start hidden only while animated and not yet in view. */
+.features__grid--animated .features__card {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.features__grid--animated.is-visible .features__card {
+  animation: features-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(var(--i, 0) * 120ms);
+}
+
+@keyframes features-rise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .features__grid--animated .features__card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+
+.features__card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.features__card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+/* Hugeicons glyph, plain ink with no tile behind it. */
+.features__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  font-size: 18px;
+}
+
+.features__card-title {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0;
+}
+
+.features__stat {
+  font-size: 48px;
+  line-height: 1;
+}
+
+.features__trend {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+.features__trend-value {
+  color: var(--success);
+}
+
+.features__body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 8px 0 0;
+}

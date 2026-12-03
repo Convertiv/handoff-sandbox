@@ -1,0 +1,29 @@
+{
+  "name": "handoff-sandbox",
+  "version": "0.1.0",
+  "description": "The public Handoff sandbox: a sample design system any person or AI agent can browse and connect to over MCP.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "handoff-app start",
+    "dev": "handoff-app dev",
+    "build": "handoff-app build",
+    "build:registry": "handoff-app build --target registry --profile registry --package vercel",
+    "publish:registry": "handoff-app publish all --profile registry",
+    "db:migrate": "handoff-app db:migrate --profile registry"
+  },
+  "dependencies": {
+    "handoff-app": "file:vendor/handoff-app-2.3.0-1-sandbox.tgz",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10"
+  }
+}
